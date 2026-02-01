@@ -1,0 +1,35 @@
+# Ignore local venvs
+.venv/
+.venv311/
+
+# Ignore large deploy model binaries (add with Git LFS if you want to track them)
+deploy/models/*
+# Ignore trained model weights and exports
+AI-Model/**/weights/*
+*.pt
+*.onnx
+
+# Typical Python ignores
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+*.log
+
+# Ignore any local secrets / runtime files
+.env.local
+.secrets/
+
+# Ignore run outputs and large generated artifacts
+*/runs/*
+runs/
+*.mp4
+*.avi
+
+# Note: trained model weights are ignored above via '*.pt' and '*.onnx'.
+# If you need to keep models in repo, use Git LFS (.gitattributes provided).
+/NutriCycle-Objects-Detection-v1.v1-v1-baseline.yolov8
