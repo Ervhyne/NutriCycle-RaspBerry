@@ -2,13 +2,6 @@
 .venv/
 .venv311/
 
-# Ignore large deploy model binaries (add with Git LFS if you want to track them)
-deploy/models/*
-# Ignore trained model weights and exports
-AI-Model/**/weights/*
-*.pt
-*.onnx
-
 # Typical Python ignores
 __pycache__/
 *.pyc
